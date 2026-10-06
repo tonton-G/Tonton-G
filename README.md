@@ -44,3 +44,6 @@
 - **Infrastructure as code:** Terraform modules and Packer image builds
 - **CI/CD:** automated build, test, and deploy pipelines with GitHub Actions
 - **Mobile:** Flutter performance and testing, plus Xcode and iOS fundamentals
+
+
+![Profile Views](https://komarev.com/ghpvc/?username=Tonton21-afk&style=for-the-badge)
