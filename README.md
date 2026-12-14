@@ -8,4 +8,4 @@ Software engineer on a DevOps track. Building cloud infrastructure on **AWS** wi
 
 **Stack:** AWS, Terraform, Docker, GitHub Actions, Python, React, TypeScript, Tailwind, Node.js, PostgreSQL, 
 
-![Profile Views](https://komarev.com/ghpvc/?username=Tonton21-afk&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=Tonton21-afk&style=for-the-badge&color=0e75b6&base=15830)
