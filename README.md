@@ -6,4 +6,6 @@ Software engineer on a DevOps track. Building cloud infrastructure on **AWS** wi
 
 **Certifications:** [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/9331b523-4996-408f-914e-4ef03bd22d00/public_url) · [HashiCorp Certified: Terraform Associate](https://www.credly.com/badges/cb5a6c42-d87b-457b-8322-662db39c6440/public_url) · [AWS Certified Cloud Practitioner](https://www.credly.com/badges/3404d04e-8ec2-414e-922f-568f25b8cfed/public_url)
 
-**Stack:** AWS, Terraform, Docker, GitHub Actions, Python, React, TypeScript, Tailwind, Node.js, PostgreSQL, Flutter
+**Stack:** AWS, Terraform, Docker, GitHub Actions, Python, React, TypeScript, Tailwind, Node.js, PostgreSQL, 
+
+ ![Profile Views](https://komarev.com/ghpvc/?username=tonton-G&style=flat&color=0e75b6)
